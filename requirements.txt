@@ -1,0 +1,6 @@
+streamlit
+networkx
+pyvis
+python-louvain
+pandas
+numpy
