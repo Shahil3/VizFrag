@@ -1,6 +1,8 @@
-streamlit
-networkx
-pyvis
-python-louvain
-pandas
-numpy
+# requirements.txt
+streamlit==1.37.0
+pandas==2.2.2
+numpy==1.26.4
+networkx==2.8.8          # avoids API breaks for community detection
+python-louvain==0.16     # package name is "python-louvain"
+pyvis==0.3.2
+matplotlib==3.8.4
